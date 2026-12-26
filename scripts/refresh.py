@@ -34,6 +34,11 @@ def main():
     d = json.loads(get(API))
     if d.get("stale") or not d.get("rows") or not any(r["price_usd_hr"] for r in d["rows"]):
         sys.exit("the live prices are stale or missing: nothing changed")
+    csv_path = ROOT / "llm-serving-gpu-benchmarks.csv"
+    existing_rows = max(0, len(csv_path.read_text().splitlines()) - 1) if csv_path.exists() else 0
+    if len(d["rows"]) < existing_rows:
+        print(f"live API has {len(d['rows'])} rows vs {existing_rows} already published: keeping newer dataset until site deploy")
+        return
     md = get(API + "&format=markdown")
     live = md.split("## How it was timed")[0].split("\n", 1)[1].strip()  # the table and the cheapest card per model
     live = re.sub(r"(https://fastgpu\.co/(?:gpus|llm)[^\s)?]*)(\?[^\s)]*)?", lambda m: m[1] + (m[2] + "&" if m[2] else "?") + UTM, live)
@@ -44,7 +49,7 @@ def main():
     if n != 1:
         sys.exit("README.md has no live part")
     readme.write_text(new)
-    (ROOT / "llm-serving-gpu-benchmarks.csv").write_text(get(API + "&format=csv"))
+    csv_path.write_text(get(API + "&format=csv"))
     print("prices of", d["prices_as_of"], "beside", len(d["rows"]), "runs")
 
 
