@@ -25,7 +25,13 @@ Of the cards that write the first word within 5 seconds.
 - **Muse Glimmer 1.5 30B** (NVFP4): RTX 5090 makes 1,468 tokens per second for 64 people at once, $0.051 per million answer tokens at $0.27/hr from Packet.ai. The quickest was H100 SXM, 2,417 tokens per second. [Every card](https://fastgpu.co/llm-tokens-per-second?model=muse-glimmer-1-5-30b&utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
 <!-- /live -->
 
-**[Pick your model and load, and rent a card](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)** · [Q1 2027 GPU Procurement Pack & 15-GPU Slack Alerts](https://fastgpu.co/gpu-buyer-pack?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) · [Hugging Face dataset](https://huggingface.co/datasets/fastgpu/llm-serving-gpu-benchmarks) · [Hugging Face Space](https://huggingface.co/spaces/fastgpu/llm-tokens-per-second-by-gpu) · [Zenodo DOI 10.5281/zenodo.25646179](https://doi.org/10.5281/zenodo.25646179)
+**[Pick your model and load, and rent a card](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)** · [Set a free GPU price-drop alert](https://fastgpu.co/alerts?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) · [Embed live GPU cost widgets & SVG badges](https://fastgpu.co/embed?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) · [Q1 2027 GPU Procurement Pack & 15-GPU Slack Alerts](https://fastgpu.co/gpu-buyer-pack?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) · [Hugging Face dataset](https://huggingface.co/datasets/fastgpu/llm-serving-gpu-benchmarks) · [Hugging Face Space](https://huggingface.co/spaces/fastgpu/llm-tokens-per-second-by-gpu) · [Zenodo DOI 10.5281/zenodo.25646179](https://doi.org/10.5281/zenodo.25646179)
+
+[![H100 SXM live price](https://fastgpu.co/badge/gpu/h100-sxm.svg)](https://fastgpu.co/gpus/h100-sxm?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
+[![RTX PRO 6000 live price](https://fastgpu.co/badge/gpu/rtx-pro-6000.svg)](https://fastgpu.co/gpus/rtx-pro-6000?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
+[![RTX 5090 live price](https://fastgpu.co/badge/gpu/rtx-5090.svg)](https://fastgpu.co/gpus/rtx-5090?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
+[![A100 80GB live price](https://fastgpu.co/badge/gpu/a100-80gb.svg)](https://fastgpu.co/gpus/a100-80gb?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
+[![RTX 4090 live price](https://fastgpu.co/badge/gpu/rtx-4090.svg)](https://fastgpu.co/gpus/rtx-4090?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
