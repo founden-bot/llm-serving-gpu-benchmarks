@@ -67,3 +67,11 @@ Your own service will differ. Longer questions slow a card down, and people who 
 ## Licence
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with a link to https://fastgpu.co/llm-tokens-per-second. Code: MIT.
+
+## January 2027 self-hosting & batch GPU cost guides
+
+Live-priced breakdowns pairing these hardware vLLM runs and published ASR/OCR speeds with current RunPod, Vast.ai, and Vultr hourly rates:
+
+- [Self-Hosting gpt-oss-20b & gpt-oss-120b: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-gpt-oss-20b-120b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) - 32 timed vLLM runs, A100 80GB vs RTX PRO 6000 KV-cache ceilings, and API break-even math
+- [Self-Hosting Muse Glimmer 1.5 30B: RunPod vs Vast.ai vs Vultr](https://fastgpu.co/blog/self-hosting-muse-glimmer-1-5-30b-cloud-gpu-cost-2027?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) - NVFP4 vLLM & 4-bit llama.cpp speeds across RTX 4090, RTX 5090, RTX PRO 6000, and H100 SXM
+- [Audio Transcription Cost on a Rented GPU (Whisper & Parakeet)](https://fastgpu.co/transcription-cost?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) and [OCR Cost per Page (PaddleOCR-VL)](https://fastgpu.co/ocr-cost?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) - live GPU costs vs OpenAI, AssemblyAI, Deepgram, Google Document AI, Textract, and Mistral
