@@ -25,7 +25,7 @@ Of the cards that write the first word within 5 seconds.
 - **Muse Glimmer 1.5 30B** (NVFP4): RTX 5090 makes 1,468 tokens per second for 64 people at once, $0.051 per million answer tokens at $0.27/hr from Packet.ai. The quickest was H100 SXM, 2,417 tokens per second. [Every card](https://fastgpu.co/llm-tokens-per-second?model=muse-glimmer-1-5-30b&utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
 <!-- /live -->
 
-**[Pick your model and load, and rent a card](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)** · [Hugging Face dataset](https://huggingface.co/datasets/fastgpu/llm-serving-gpu-benchmarks) · [Hugging Face Space](https://huggingface.co/spaces/fastgpu/llm-tokens-per-second-by-gpu) · [Zenodo DOI 10.5281/zenodo.25646179](https://doi.org/10.5281/zenodo.25646179)
+**[Pick your model and load, and rent a card](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)** · [Q1 2027 GPU Procurement Pack & 15-GPU Slack Alerts](https://fastgpu.co/gpu-buyer-pack?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks) · [Hugging Face dataset](https://huggingface.co/datasets/fastgpu/llm-serving-gpu-benchmarks) · [Hugging Face Space](https://huggingface.co/spaces/fastgpu/llm-tokens-per-second-by-gpu) · [Zenodo DOI 10.5281/zenodo.25646179](https://doi.org/10.5281/zenodo.25646179)
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
