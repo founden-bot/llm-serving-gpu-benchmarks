@@ -33,6 +33,8 @@ Of the cards that write the first word within 5 seconds.
 [![A100 80GB live price](https://fastgpu.co/badge/gpu/a100-80gb.svg)](https://fastgpu.co/gpus/a100-80gb?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
 [![RTX 4090 live price](https://fastgpu.co/badge/gpu/rtx-4090.svg)](https://fastgpu.co/gpus/rtx-4090?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks)
 
+**Run one yourself:** rent a GPU with [vLLM, an API for many people](https://fastgpu.co/one-click-gpu-setups?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks#vllm), or with [Open WebUI and Ollama, a private chat page](https://fastgpu.co/one-click-gpu-setups?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks#open-webui), already installed. The Open WebUI start script is [open](https://github.com/founden-bot/runpod-templates).
+
 Some of the links are from our partners. We might earn a commission if you click one.
 
 ## Use the data
