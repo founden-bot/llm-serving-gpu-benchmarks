@@ -2,6 +2,26 @@
 
 How many tokens per second one rented GPU serves with vLLM, for 1, 16, 64 and 256 people asking at once, on open models from 8B to 120B parameters. Every speed was timed on a real machine, and the rental price and cost per million tokens beside it refresh every day. Open data by [FastGPU](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks).
 
+**[Rent a GPU or keep paying per token?](https://colab.research.google.com/github/founden-bot/llm-serving-gpu-benchmarks/blob/main/notebooks/vllm_rent_or_api.ipynb)** Run the CPU notebook with your daily traffic and API prices. It calculates the break-even request volume on each measured GPU, flags when a single card cannot keep up, and prices a separate quarter of QLoRA or LoRA training.
+
+### Price your own vLLM benchmark
+
+With Python 3 and the standard library, run the following from the repository. The API prices below are examples in dollars per million input and output tokens. Replace them with your own rates.
+
+```sh
+python3 rent_or_api.py --model openai/gpt-oss-20b --users 16 --requests 10000 --input-rate 0.15 --output-rate 0.60
+```
+
+If you saved one successful single-GPU [vLLM serving benchmark](https://docs.vllm.ai/en/latest/benchmarking/cli/) with `--save-result`, use the JSON on your own machine. Set the GPU slug to the exact card tested. No prompts, file contents or request volumes leave your machine. The tool fetches the same [public pricing and timing table](https://fastgpu.co/api/v1/serving-speeds) for every calculation.
+
+```sh
+python3 rent_or_api.py --gpu h100-sxm --result result.json --requests 20000 --hours 24 --headroom 30
+```
+
+The cost comparison counts **all billed hours**, including idle time. Daily capacity uses total generated tokens per second, the measured answer length and the fraction of capacity you keep free for bursts. Check tail latency on your traffic before committing. Use `--overhead` for quarterly disk, transfer and operating costs. [Compare rentals](https://fastgpu.co/gpu-pricing?utm_source=github&utm_medium=benchmark&utm_campaign=vllm-rent-or-api&utm_content=prices) or [size your own endpoint](https://fastgpu.co/gpu-inference-cost-calculator?utm_source=github&utm_medium=benchmark&utm_campaign=vllm-rent-or-api&utm_content=serve).
+
+## Measured serving rates
+
 <!-- live -->
 Tokens per second with 64 people asking at once, then dollars per million answer tokens at the card's price of Dec 28, 18:03 UTC. An empty cell was not timed: the model does not fit that card, or we did not run it there.
 
