@@ -1,5 +1,7 @@
 # LLM serving speed per GPU, measured with vLLM
 
+> **Q1 2027 Live Calculator & Spot vs On-Demand:** Size any model or VRAM target for live `$/hr`, `$/1M output tokens`, `$0` egress, and Spot vs Flat Monthly clouds at [fastgpu.co/calculator](https://fastgpu.co/calculator?utm_source=github&utm_medium=readme&utm_campaign=vllm-benchmarks) and [fastgpu.co/spot-vs-on-demand](https://fastgpu.co/spot-vs-on-demand?utm_source=github&utm_medium=readme&utm_campaign=vllm-benchmarks).
+
 How many tokens per second one rented GPU serves with vLLM, for 1, 16, 64 and 256 people asking at once, on open models from 8B to 120B parameters. Every speed was timed on a real machine, and the rental price and cost per million tokens beside it refresh every day. Open data by [FastGPU](https://fastgpu.co/llm-tokens-per-second?utm_source=github&utm_medium=readme&utm_campaign=llm-serving-gpu-benchmarks).
 
 **[Rent a GPU or keep paying per token?](https://colab.research.google.com/github/founden-bot/llm-serving-gpu-benchmarks/blob/main/notebooks/vllm_rent_or_api.ipynb)** Run the CPU notebook with your daily traffic and API prices. It calculates the break-even request volume on each measured GPU, flags when a single card cannot keep up, and prices a separate quarter of QLoRA or LoRA training.
